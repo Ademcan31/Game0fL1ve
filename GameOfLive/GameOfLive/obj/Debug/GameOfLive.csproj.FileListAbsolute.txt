@@ -1,8 +1,0 @@
-C:\Users\AsusNB\Desktop\kod\GameOfLive\GameOfLive\bin\Debug\GameOfLive.exe.config
-C:\Users\AsusNB\Desktop\kod\GameOfLive\GameOfLive\bin\Debug\GameOfLive.exe
-C:\Users\AsusNB\Desktop\kod\GameOfLive\GameOfLive\bin\Debug\GameOfLive.pdb
-C:\Users\AsusNB\Desktop\kod\GameOfLive\GameOfLive\obj\Debug\GameOfLive.csproj.AssemblyReference.cache
-C:\Users\AsusNB\Desktop\kod\GameOfLive\GameOfLive\obj\Debug\GameOfLive.csproj.CoreCompileInputs.cache
-C:\Users\AsusNB\Desktop\kod\GameOfLive\GameOfLive\obj\Debug\GameOfLive.exe
-C:\Users\AsusNB\Desktop\kod\GameOfLive\GameOfLive\obj\Debug\GameOfLive.pdb
-C:\Users\AsusNB\Desktop\kod\GameOfLive\GameOfLive\obj\Debug\GameOfLive.exe.config
